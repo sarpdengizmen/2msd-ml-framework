@@ -1,4 +1,4 @@
-weights/*.pt
+# weights/*.pt  (tracked)
 __pycache__/
 *.pyc
 .pytest_cache/
@@ -11,8 +11,10 @@ brief.md
 
 # Generated figures and data artifacts
 fig*.png
-data/
 docs/
+data/*.png
+data/*.mp4
+data/*.json
 
 # Test artifacts
 .coverage
