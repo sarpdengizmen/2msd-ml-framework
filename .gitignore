@@ -1,0 +1,18 @@
+weights/*.pt
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# Report and handoff docs
+reference.tex
+brief.md
+
+# Generated figures and data artifacts
+fig*.png
+data/
+docs/
+
+# Test artifacts
+.coverage
